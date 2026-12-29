@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Ali Jafar Gholizadeh 👋
 
-<!--
-**Aliplayer002/Aliplayer002** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Full-Stack Developer & IT Specialist** based in Tehran, Iran. I build modern web applications and scalable business systems — from frontend and backend development to API design — and I also manage IT infrastructure and digital solutions for organizations.
 
-Here are some ideas to get you started:
+- 🔭 Currently: Backend Developer at **Ziprin** (e-commerce) and Full-Stack Developer & IT Specialist at **Ideh Pouyan Energy** (office-automation systems)
+- 🌱 Learning: cloud computing, DevOps, and French
+- 💬 Ask me about: Next.js, React, Node.js, NestJS, and building business web apps
+- 📫 Reach me: Aligholizade538@gmail.com · [uniico.ir](https://uniico.ir)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech stack
+
+**Frontend:** JavaScript · React · Next.js · HTML · CSS · Tailwind CSS · Redux · Bootstrap · jQuery
+**Backend:** Node.js · NestJS · Express.js · REST APIs · JWT · MongoDB · Python
+**CMS & E-commerce:** WordPress · WooCommerce · Elementor · JetEngine
+**Tools:** Git · GitHub · SEO · Photoshop · Illustrator · Premiere
+
+## Featured work
+
+- 🛒 [Samin Coffee](https://samincoffee.ir) — end-to-end e-commerce store for coffee and café supplies
+- 🐦 [Simorgh Alavi](https://simorghalavi.ir) — pet-shop website, from Figma design to WordPress build
+- 🎓 [Mana Tattoo Academy](https://manatattooacademy.ir) — introductory and educational website
+- 🎮 [QuizGame-WithApi](https://github.com/Aliplayer002/QuizGame-WithApi) — web-based quiz game powered by an API
