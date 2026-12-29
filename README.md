@@ -5,14 +5,16 @@
 - 🔭 Currently: Backend Developer at **Ziprin** (e-commerce) and Full-Stack Developer & IT Specialist at **Ideh Pouyan Energy** (office-automation systems)
 - 🌱 Learning: cloud computing, DevOps, and French
 - 💬 Ask me about: Next.js, React, Node.js, NestJS, and building business web apps
-- 📫 Reach me: Aligholizade538@gmail.com · [uniico.ir](https://uniico.ir)
+- 📫 Reach me: Aligholizade538@gmail.com
+- 🌍 Open to remote opportunities
 
 ## Tech stack
 
 **Frontend:** JavaScript · React · Next.js · HTML · CSS · Tailwind CSS · Redux · Bootstrap · jQuery
 **Backend:** Node.js · NestJS · Express.js · REST APIs · JWT · MongoDB · Python
+**Cloud & DevOps:** Docker · Linux · Git · CI/CD · AWS
 **CMS & E-commerce:** WordPress · WooCommerce · Elementor · JetEngine
-**Tools:** Git · GitHub · SEO · Photoshop · Illustrator · Premiere
+**Tools:** SEO · Photoshop · Illustrator · Premiere
 
 ## Featured work
 
